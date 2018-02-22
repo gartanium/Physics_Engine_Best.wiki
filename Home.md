@@ -1,6 +1,6 @@
 Welcome to my project.
 
-This project was my final assignment for me Concurrency and Parallelism. For this project, I created a multi threaded physics engine that simply simulates collisions between circles, and the screen. I use OpenGl and the SDL library. I also used OpenMp for working with threads. I followed Lazy Foo's tutorials to render circles to the screen, which can be found here: http://lazyfoo.net/SDL_tutorials/. Much of my rendering code came from following his tutorials.
+This project was my final assignment for me Concurrency and Parallelism. For this project, I created a multi-threaded physics engine that simply simulates collisions between circles, and the screen. I used OpenGl and the SDL library. I also used OpenMp for working with threads. I followed Lazy Foo's tutorials to render circles to the screen, which can be found here: http://lazyfoo.net/SDL_tutorials/. Much of my rendering code came from following his tutorials.
 
 To create a quicker program, I used three threads to double the amount of frames I can simulate in one minute. One thread handles the OpenGl code. Another thread handles object and screen collisions. The third thread handles object to object collisions. With the settings listed below, my personal computer reached 62 frames a second when choosing option 2 (three threads). When choosing option 1 and 0, it reached 32 frames a second.
 
